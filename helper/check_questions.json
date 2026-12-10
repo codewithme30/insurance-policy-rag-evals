@@ -1,0 +1,62 @@
+[
+  {
+    "id": "c01",
+    "card": "CIBC Aventura Visa Infinite",
+    "question": "On my CIBC Aventura Visa Infinite, how much can I claim if my flight is delayed?",
+    "pages": [1,2,35,36,38]
+  },
+  {
+    "id": "c02",
+    "card": "CIBC Aventura Visa Infinite",
+    "question": "My bag is late on a trip with my CIBC Aventura Visa Infinite. How much can I spend on clothes?",
+    "pages": [1,2,35,36,37,38,40,43,48]
+  },
+  {
+    "id": "c03",
+    "card": "CIBC Aventura Visa Infinite",
+    "question": "I'm 67. How many days of medical coverage does my CIBC Aventura Visa Infinite give me?",
+    "pages": [2,4,5,6,8,11,14,31]
+  },
+  {
+    "id": "c04",
+    "card": "TD First Class Travel Visa Infinite",
+    "question": "On my TD First Class Travel Visa Infinite, how long must my flight be delayed before I can claim?",
+    "pages": [1,6,8,18,19,22,30,31,32,33,35,47]
+  },
+  {
+    "id": "c05",
+    "card": "TD First Class Travel Visa Infinite",
+    "question": "The airline lost my suitcase for good. What will my TD First Class Travel Visa Infinite pay?",
+    "pages": [1,30,31,32,33,47]
+  },
+  {
+    "id": "c06",
+    "card": "TD First Class Travel Visa Infinite",
+    "question": "I'm 50. How many days of travel medical coverage does my TD First Class Travel Visa Infinite give me?",
+    "pages": [1,4,6,10,26,39,40]
+  },
+  {
+    "id": "c07",
+    "card": "TD First Class Travel Visa Infinite",
+    "question": "What is the most my TD First Class Travel Visa Infinite will pay if I have to cancel my trip?",
+    "pages": [1,13,14,15,17,19,20,21,22,23]
+  },
+  {
+    "id": "c08",
+    "card": "BMO Ascend World Elite",
+    "question": "On my BMO Ascend World Elite, how long must my flight be delayed before I can claim?",
+    "pages": [4,6,38,39,40]
+  },
+  {
+    "id": "c09",
+    "card": "BMO Ascend World Elite",
+    "question": "My checked bag is late. How long do I have to wait before my BMO Ascend World Elite pays for essentials?",
+    "pages": [4,6,7,9,41,42,43,48,54]
+  },
+  {
+    "id": "c10",
+    "card": "BMO Ascend World Elite",
+    "question": "I'm 70. Does my BMO Ascend World Elite cover emergency medical costs?",
+    "pages": [5,12,15,26]
+  }
+]
