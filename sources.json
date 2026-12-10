@@ -5,7 +5,7 @@
     "slug": "cibc-aventura",
     "url": "https://www.cibc.com/content/dam/personal_banking/credit_cards/agreements_and_insurance/aventura-infinite-certificate-en.pdf",
     "booklet_date": "2025-07",
-    "sha256": ""
+    "sha256": "ae5cd8ea0783cc76407de1eede01e97d58d6c622a5a8f9b3edaff3fd4649ee6a"
   },
   {
     "card": "TD First Class Travel Visa Infinite",
@@ -13,7 +13,7 @@
     "slug": "td-first-class",
     "url": "https://www.td.com/content/dam/tdct/document/pdf/personal-banking/credit-cards/welcome-guide/firstclasstravel-bcg-en.pdf",
     "booklet_date": "unknown",
-    "sha256": ""
+    "sha256": "b647c003ec51fd57494f6df2a79a6e39ab8155979ddd1121f54a32a1171cfa82"
   },
   {
     "card": "BMO Ascend World Elite",
@@ -21,6 +21,6 @@
     "slug": "bmo-ascend",
     "url": "https://www.bmo.com/pdf/World_Elite_Cardholder_Agreement.pdf",
     "booklet_date": "2022-10",
-    "sha256": ""
+    "sha256": "cf9c4adca023657263e50d2f6322f565ecfdaa055ec74d5e73e791d6a7080d76"
   }
 ]
