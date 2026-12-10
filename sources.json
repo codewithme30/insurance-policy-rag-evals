@@ -1,0 +1,26 @@
+[
+  {
+    "card": "CIBC Aventura Visa Infinite",
+    "bank": "CIBC",
+    "slug": "cibc-aventura",
+    "url": "https://www.cibc.com/content/dam/personal_banking/credit_cards/agreements_and_insurance/aventura-infinite-certificate-en.pdf",
+    "booklet_date": "2025-07",
+    "sha256": ""
+  },
+  {
+    "card": "TD First Class Travel Visa Infinite",
+    "bank": "TD",
+    "slug": "td-first-class",
+    "url": "https://www.td.com/content/dam/tdct/document/pdf/personal-banking/credit-cards/welcome-guide/firstclasstravel-bcg-en.pdf",
+    "booklet_date": "unknown",
+    "sha256": ""
+  },
+  {
+    "card": "BMO Ascend World Elite",
+    "bank": "BMO",
+    "slug": "bmo-ascend",
+    "url": "https://www.bmo.com/pdf/World_Elite_Cardholder_Agreement.pdf",
+    "booklet_date": "2022-10",
+    "sha256": ""
+  }
+]
