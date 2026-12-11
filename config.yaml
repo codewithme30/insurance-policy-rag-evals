@@ -3,3 +3,5 @@ chunk_overlap: 40
 top_k: 5
 answer_model: claude-haiku-5-5
 judge_model: gpt-5.4
+page_title: Travel insurance Q&A
+app_title: Credit Card Travel Insurance Q&A

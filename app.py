@@ -1,12 +1,16 @@
 """Chat screen for the travel insurance chatbot. Run: streamlit run app.py"""
 import traceback
+import yaml
+from pathlib import Path
 
 import streamlit as st
 
 from rag import ask
 
-st.set_page_config(page_title="Travel insurance Q&A")
-st.title("Credit Card Travel Insurance Q&A")
+CONFIG = yaml.safe_load(Path("config.yaml").read_text(encoding="utf-8"))
+
+st.set_page_config(CONFIG["page_title"])
+st.title(CONFIG["app_title"])
 st.warning("This is a demo. Answers come from credit card booklets and may not be accurate. "
            "Always confirm your coverage with your insurer before you rely on it.")
 
