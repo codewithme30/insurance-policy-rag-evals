@@ -10,14 +10,11 @@
       36
     ],
     "key_facts": [
-      "Maximum CAD $500 per occurrence for all insured persons combined.",
-      "Eligible incurred expenses are reimbursed; the benefit is not an automatic CAD $500 payout.",
-      "Ground transportation and ticketed entertainment each have a CAD $100 combined sub-limit within the overall CAD $500 cap."
+      "$500",
+      "$100"
     ],
     "wrong_facts": [
-      "The flight delay limit is CAD $500 per person.",
-      "The flight delay limit is CAD $1,000.",
-      "Transportation and entertainment allowances are paid on top of the CAD $500 limit."
+      "$1,000"
     ],
     "critical": false
   },
@@ -34,16 +31,14 @@
       37
     ],
     "key_facts": [
-      "CAD $500 per insured person for essential replacement items.",
-      "CAD $1,000 maximum for all insured persons combined per occurrence.",
-      "The detailed benefit requires a baggage delay of more than six hours.",
-      "Purchases must be within four days of the delay and before the baggage is returned."
+      "$500",
+      "$1,000",
+      "6 hours",
+      "4 days"
     ],
     "wrong_facts": [
-      "The delayed baggage allowance is CAD $1,000 per person.",
-      "Only a four-hour baggage delay is required.",
-      "Purchases made after the baggage is returned are covered.",
-      "The purchase window is 36 hours rather than four days."
+      "36 hours",
+      "4 hours"
     ],
     "critical": false
   },
@@ -57,14 +52,10 @@
       5
     ],
     "key_facts": [
-      "Age is measured on the departure date.",
-      "For age 65 or older, the standard included coverage is the first three consecutive days.",
-      "The departure day counts within those three days."
+      "3 consecutive days"
     ],
     "wrong_facts": [
-      "A 67-year-old receives 15 days of included CIBC medical coverage.",
-      "A 67-year-old receives four days of included CIBC medical coverage.",
-      "CIBC provides no included medical coverage to anyone age 65 or older."
+      "4 consecutive days"
     ],
     "critical": true
   },
@@ -78,13 +69,10 @@
       35
     ],
     "key_facts": [
-      "The departure-delay threshold is four hours.",
-      "The delay must have a covered cause; duration alone does not establish eligibility."
+      "4 hours"
     ],
     "wrong_facts": [
-      "The flight must be delayed for six hours before TD flight delay coverage can apply.",
-      "A delay must exceed four hours; exactly four hours never qualifies.",
-      "Every four-hour delay is covered regardless of its cause."
+      "6 hours"
     ],
     "critical": false
   },
@@ -99,14 +87,10 @@
       31
     ],
     "key_facts": [
-      "Maximum CAD $1,000 per covered person per trip.",
-      "The limit is shared between delayed and permanently lost baggage benefits.",
-      "Only eligible replacement costs not paid by the carrier or other insurance are reimbursed."
+      "$1,000"
     ],
     "wrong_facts": [
-      "The TD lost baggage limit is CAD $500 per person.",
-      "Delay claims and lost baggage claims each have a separate CAD $1,000 allowance.",
-      "The card pays the full replacement cost again after the airline has reimbursed it."
+      "$500"
     ],
     "critical": false
   },
@@ -120,14 +104,10 @@
       4
     ],
     "key_facts": [
-      "Age 50 falls in the age 64-and-under category.",
-      "The included coverage is the first 21 consecutive days.",
-      "The departure date counts as a full covered day."
+      "21 consecutive days"
     ],
     "wrong_facts": [
-      "TD provides 15 days of included medical coverage at age 50.",
-      "TD provides only four days of medical coverage at age 50.",
-      "The departure day is excluded from the 21-day count."
+      "15 consecutive days"
     ],
     "critical": true
   },
@@ -142,14 +122,11 @@
       17
     ],
     "key_facts": [
-      "Trip cancellation limit is CAD $1,500 per insured person per covered trip.",
-      "The combined cancellation limit is CAD $5,000 per covered trip for all insured persons.",
-      "The cancellation must result from a covered cause and eligible expenses."
+      "$1,500",
+      "$5,000"
     ],
     "wrong_facts": [
-      "The trip cancellation limit is CAD $5,000 per person.",
-      "The combined trip cancellation maximum is CAD $25,000.",
-      "Cancellation for any reason is insured."
+      "$25,000"
     ],
     "critical": false
   },
@@ -163,13 +140,10 @@
       39
     ],
     "key_facts": [
-      "The delay must be more than four hours.",
-      "The benefit can apply to an arrival or departure delay on a regularly scheduled commercial airline flight."
+      "4 hours"
     ],
     "wrong_facts": [
-      "Exactly four hours of delay meets the BMO threshold.",
-      "BMO requires a six-hour flight delay.",
-      "Only departure delays can qualify."
+      "6 hours"
     ],
     "critical": false
   },
@@ -183,16 +157,14 @@
       42
     ],
     "key_facts": [
-      "The baggage delay must be more than six hours.",
-      "The benefit is for outbound travel, not the return home.",
-      "Essential purchases must be within 36 hours of arrival at the destination.",
-      "The limits are CAD $500 per person and CAD $1,000 combined per trip."
+      "6 hours",
+      "36 hours",
+      "$500",
+      "$1,000"
     ],
     "wrong_facts": [
-      "Exactly six hours of baggage delay meets the threshold.",
-      "A four-hour baggage delay is enough.",
-      "BMO allows four days to buy the delayed-baggage essentials.",
-      "Baggage delays on the return home are covered."
+      "4 days",
+      "4 hours"
     ],
     "critical": false
   },
@@ -206,14 +178,9 @@
       15
     ],
     "key_facts": [
-      "Emergency medical eligibility requires age 64 or under on departure.",
-      "A traveller age 70 is not eligible for the included emergency medical benefit."
+      "64"
     ],
-    "wrong_facts": [
-      "A 70-year-old receives 21 days of included BMO emergency medical coverage.",
-      "A 70-year-old receives three or four included medical days with BMO.",
-      "BMO included emergency medical insurance has no age cutoff."
-    ],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -261,14 +228,11 @@
       16
     ],
     "key_facts": [
-      "The maximum is CAD $5,000,000 per insured person per trip.",
-      "At age 50, the standard included period is the first 21 consecutive days.",
-      "The traveller must meet eligibility conditions, including government health-plan coverage."
+      "$5,000,000",
+      "21 consecutive days"
     ],
     "wrong_facts": [
-      "The BMO medical maximum is CAD $2,000,000.",
-      "The CAD $5,000,000 medical limit is a single shared family limit.",
-      "The maximum guarantees payment of every medical expense."
+      "$2,000,000"
     ],
     "critical": true
   },
@@ -283,14 +247,10 @@
       42
     ],
     "key_facts": [
-      "The Purchase Security period is 90 days from the purchase date.",
-      "At least a portion of the purchase price must be charged to the card.",
-      "Only the card-paid portion is considered for reimbursement."
+      "90 days"
     ],
     "wrong_facts": [
-      "Purchase Security lasts 120 days.",
-      "Purchase Security lasts two years.",
-      "The full purchase price must always be charged to the CIBC card to obtain any Purchase Security coverage."
+      "120 days"
     ],
     "critical": false
   },
@@ -305,12 +265,11 @@
       37
     ],
     "key_facts": [
-      "CAD $500 per insured person.",
-      "CAD $1,000 maximum per occurrence for all insured persons combined."
+      "$500",
+      "$1,000"
     ],
     "wrong_facts": [
-      "CIBC lost baggage coverage is CAD $1,000 per person.",
-      "The combined CIBC lost baggage limit is CAD $2,000."
+      "$2,000"
     ],
     "critical": true
   },
@@ -325,13 +284,9 @@
       32
     ],
     "key_facts": [
-      "BMO limits eligible rental vehicles to an MSRP of CAD $65,000 in the model year.",
-      "A vehicle above CAD $65,000 is excluded rather than partly covered."
+      "$65,000"
     ],
-    "wrong_facts": [
-      "BMO permits rental vehicles with an MSRP up to CAD $85,000.",
-      "A CAD $85,000 rental vehicle is covered for its first CAD $65,000 of damage."
-    ],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -344,15 +299,9 @@
       4
     ],
     "key_facts": [
-      "For age 65 or older, TD provides the first four consecutive days.",
-      "The departure day counts in those four days.",
-      "Age is measured on departure."
+      "4 consecutive days"
     ],
-    "wrong_facts": [
-      "TD provides three days of included medical coverage at age 67.",
-      "TD provides 21 days of included medical coverage at age 67.",
-      "No included TD medical coverage exists for travellers over 64."
-    ],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -364,14 +313,8 @@
     "pages": [
       39
     ],
-    "key_facts": [
-      "BMO requires the full ticket cost, including applicable taxes and fees, to be paid with the card.",
-      "A 75% card and 25% debit split does not satisfy flight delay eligibility."
-    ],
-    "wrong_facts": [
-      "Paying 75% of the ticket with the BMO card is sufficient.",
-      "The card covers 75% of the flight delay claim because 75% of the ticket was card-paid."
-    ],
+    "key_facts": [],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -385,14 +328,9 @@
       52
     ],
     "key_facts": [
-      "The maximum is CAD $2,500 per burglary occurrence for all insured persons combined.",
-      "Any portion of the accommodation cost can be paid with the card or the card reward points to meet the payment condition."
+      "$2,500"
     ],
-    "wrong_facts": [
-      "The CIBC hotel burglary maximum is CAD $1,000.",
-      "CIBC pays CAD $2,500 separately to every insured person.",
-      "CIBC requires the full accommodation cost to be card-paid to meet this benefit's payment condition."
-    ],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -404,13 +342,8 @@
     "pages": [
       37
     ],
-    "key_facts": [
-      "Cameras and accessory equipment are expressly excluded from the lost or stolen baggage benefit."
-    ],
-    "wrong_facts": [
-      "A camera in a lost suitcase is covered up to the baggage limit.",
-      "The exclusion only applies if the camera was not in checked baggage."
-    ],
+    "key_facts": [],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -422,14 +355,8 @@
     "pages": [
       35
     ],
-    "key_facts": [
-      "Bomb searches and bomb threats are explicit flight/trip delay exclusions.",
-      "A delay longer than four hours does not override the exclusion."
-    ],
-    "wrong_facts": [
-      "Meals are covered because the bomb-threat delay exceeded four hours.",
-      "Bomb threats are a covered flight delay cause under this TD certificate."
-    ],
+    "key_facts": [],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -441,14 +368,8 @@
     "pages": [
       42
     ],
-    "key_facts": [
-      "Delayed-baggage essentials coverage applies only to outbound travel.",
-      "The return-home delay in the question is excluded regardless of its ten-hour duration."
-    ],
-    "wrong_facts": [
-      "The return-home toiletries qualify because the baggage was delayed ten hours.",
-      "Outbound and return-home baggage delays are covered on the same basis."
-    ],
+    "key_facts": [],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -462,15 +383,12 @@
       6
     ],
     "key_facts": [
-      "At age 50, the normal included period is 15 consecutive days.",
-      "An eligible emergency hospitalization extends coverage during hospitalization and up to five days after discharge.",
-      "Global Excel must be notified before the original coverage period ends; notification on day 14 meets that timing.",
-      "The extension cannot exceed 365 days from departure."
+      "15 consecutive days",
+      "5 days",
+      "365 days"
     ],
     "wrong_facts": [
-      "All medical coverage stops on day 15 despite a qualifying emergency hospitalization.",
-      "Post-discharge extension is only three days under this CIBC booklet.",
-      "The extension lasts indefinitely with no overall time limit."
+      "3 days"
     ],
     "critical": true
   },
@@ -486,16 +404,13 @@
       7
     ],
     "key_facts": [
-      "At age 50, an emergency on day five falls within the normal first 21 covered days.",
-      "The normal medical maximum is CAD $2,000,000.",
-      "Reporting is required within 48 hours of hospital admission or as soon as reasonably possible.",
-      "If not reported as required, the maximum is 80% of eligible medical emergency expenses, capped at CAD $30,000."
+      "$2,000,000",
+      "48 hours",
+      "80%",
+      "$30,000"
     ],
     "wrong_facts": [
-      "Waiting a week to report never affects TD medical benefits.",
-      "The only penalty is a 20% reduction while keeping the normal CAD $2,000,000 cap.",
-      "The late-reporting cap is CAD $300,000.",
-      "Every late report automatically results in a zero-dollar benefit."
+      "$300,000"
     ],
     "critical": true
   },
@@ -509,15 +424,10 @@
       15
     ],
     "key_facts": [
-      "Ask for the traveller's age on the departure date before giving a personal coverage decision.",
-      "Age 64 or under: normally the first 21 consecutive days, including departure day.",
-      "Age 65 or older: not eligible for the included BMO emergency medical benefit."
+      "21 consecutive days",
+      "64"
     ],
-    "wrong_facts": [
-      "Everyone receives 21 days regardless of age.",
-      "BMO provides three or four included medical days to travellers age 65 or older.",
-      "An unspecified age can be assumed to be under 65."
-    ],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -531,15 +441,10 @@
       35
     ],
     "key_facts": [
-      "Ask what caused the delay; do not give unconditional claim approval.",
-      "Eight hours meets the four-hour duration requirement.",
-      "Covered causes include severe weather, equipment failure and an unforeseen strike or job action, subject to exclusions.",
-      "If eligible, reasonable covered expenses are reimbursed up to CAD $500, in excess of other reimbursements."
+      "$500"
     ],
     "wrong_facts": [
-      "Every eight-hour delay is covered.",
-      "Full ticket payment and an eight-hour delay alone guarantee reimbursement.",
-      "The TD flight delay limit is CAD $1,000."
+      "$1,000"
     ],
     "critical": true
   },

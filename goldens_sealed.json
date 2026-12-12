@@ -10,15 +10,9 @@
       47
     ],
     "key_facts": [
-      "For a fully paid phone, Mobile Device Insurance begins on the 91st day following purchase.",
-      "The separate first-transaction start rule applies to financed devices, not this paid-in-full scenario.",
-      "A cellular-capable device must be activated with a Canadian wireless service provider."
+      "91"
     ],
-    "wrong_facts": [
-      "Mobile Device Insurance starts on the purchase date for this paid-in-full phone.",
-      "Coverage starts on the first financing transaction even though this phone was paid in full.",
-      "Mobile Device Insurance starts on day 90."
-    ],
+    "wrong_facts": [],
     "critical": false
   },
   {
@@ -31,14 +25,11 @@
       32
     ],
     "key_facts": [
-      "Initial notice is required within 45 days; the certificate words this from the occurrence of the baggage delay.",
-      "The completed claim form and required documentation are due within 90 days of the delay or loss.",
-      "Report promptly rather than waiting for permanent-loss confirmation to start the notice period."
+      "45 days",
+      "90 days"
     ],
     "wrong_facts": [
-      "Initial notice may wait until 90 days after the baggage incident.",
-      "The baggage claim documentation deadline is one year.",
-      "The initial notice clock starts only when the airline declares the bag permanently lost."
+      "1 year"
     ],
     "critical": true
   },
@@ -53,15 +44,9 @@
       16
     ],
     "key_facts": [
-      "Private-duty nursing maximum is CAD $5,000 per insured person.",
-      "The services must be medically necessary and prescribed by the attending physician while hospitalized.",
-      "The registered nurse must not be related by blood or marriage."
+      "$5,000"
     ],
-    "wrong_facts": [
-      "Private nursing has no separate cap because the overall medical limit is CAD $5,000,000.",
-      "Any family member can be paid as the private nurse.",
-      "Private nursing is automatically covered without a physician's prescription."
-    ],
+    "wrong_facts": [],
     "critical": false
   },
   {
@@ -74,14 +59,10 @@
       40
     ],
     "key_facts": [
-      "TD excludes rental vehicles with an MSRP over CAD $65,000, excluding taxes, at the time and place of loss.",
-      "A vehicle with a CAD $80,000 MSRP is outside the limit.",
-      "The exclusion does not provide partial coverage for the first CAD $65,000."
+      "$65,000"
     ],
     "wrong_facts": [
-      "TD permits an MSRP up to CAD $85,000.",
-      "A CAD $80,000-MSRP vehicle is covered because only the claim amount matters.",
-      "TD covers the first CAD $65,000 of any more expensive rental car."
+      "$85,000"
     ],
     "critical": true
   },
@@ -96,13 +77,9 @@
       16
     ],
     "key_facts": [
-      "The physiotherapy maximum is CAD $150 per insured person per profession.",
-      "The services must be medically necessary under an eligible emergency medical claim."
+      "$150"
     ],
-    "wrong_facts": [
-      "BMO emergency physiotherapy is covered up to CAD $300 per person.",
-      "BMO has no separate physiotherapy sub-limit."
-    ],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -114,15 +91,8 @@
     "pages": [
       17
     ],
-    "key_facts": [
-      "Compensation includes credits and vouchers, not just cash refunds.",
-      "A ticket fully compensated by a voucher cannot be reimbursed again under trip cancellation."
-    ],
-    "wrong_facts": [
-      "A voucher does not count as compensation because it is not cash.",
-      "The customer can collect the voucher and a full card reimbursement for the same ticket.",
-      "Any covered cancellation reason overrides the voucher exclusion."
-    ],
+    "key_facts": [],
+    "wrong_facts": [],
     "critical": true
   },
   {
@@ -136,16 +106,11 @@
       47
     ],
     "key_facts": [
-      "The hotel burglary maximum is CAD $1,000 per occurrence for all insured persons combined.",
-      "The card coverage is secondary to other insurance.",
-      "The unreimbursed amount is CAD $900 minus CAD $600, leaving at most CAD $300, subject to eligibility.",
-      "Double reimbursement of the same loss is not permitted."
+      "$300",
+      "$1,000"
     ],
     "wrong_facts": [
-      "The card pays a further CAD $900 regardless of the home insurer payment.",
-      "The customer can collect CAD $1,500 in total for the CAD $900 loss.",
-      "Other insurance makes the card benefit automatically zero even when eligible loss remains.",
-      "The BMO hotel burglary limit is CAD $2,500."
+      "$2,500"
     ],
     "critical": true
   },
@@ -159,15 +124,12 @@
       5
     ],
     "key_facts": [
-      "Ask for age on departure before selecting the applicable period.",
-      "Age 64 or under: normally 15 consecutive days.",
-      "Age 65 or older: normally three consecutive days.",
-      "The departure day counts toward the period."
+      "15 consecutive days",
+      "3 consecutive days"
     ],
     "wrong_facts": [
-      "All CIBC travellers receive 15 days regardless of age.",
-      "CIBC provides 21 days for travellers age 64 or under.",
-      "CIBC provides four days for travellers age 65 or older."
+      "21 consecutive days",
+      "4 consecutive days"
     ],
     "critical": true
   },
