@@ -33,12 +33,12 @@
     "key_facts": [
       "$500",
       "$1,000",
-      "6 hours",
-      "4 days"
+      "6",
+      "4"
     ],
     "wrong_facts": [
-      "36 hours",
-      "4 hours"
+      "36",
+      "4"
     ],
     "critical": false
   },

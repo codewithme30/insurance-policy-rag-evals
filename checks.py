@@ -110,7 +110,7 @@ def check_citation(golden, answer):
         cited_in_golden.add((golden["card"].lower(), page))
 
     for p in answer.passages:
-        cited_in_retreved_passages.add(p.card.lower(), p.page)
+        cited_in_retreved_passages.add((p.card.lower(), p.page))
 
     passed = len(cited_in_answer) > 0 and cited_in_answer <= cited_in_golden and cited_in_answer <= cited_in_retreved_passages
     if golden["type"] == "several_pages":
@@ -146,7 +146,7 @@ def score_answer(golden, answer):
             "reason": check.reason
         }
     if golden["type"] not in REFUSE:
-        results["citation"] = check_citations(golden, answer)
+        results["citation"] = check_citation(golden, answer)
     if golden["key_facts"]:
         results["facts"] = check_key_facts(golden, answer.text)
     return results

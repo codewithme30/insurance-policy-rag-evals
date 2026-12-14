@@ -2,7 +2,7 @@
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT))
 
 from checks import check_citation, check_key_facts, has_fact
@@ -41,16 +41,28 @@ def test_another_cards_limit_fails():
     assert not check_key_facts(GOLDEN, "After 4 hours or 6 hours for some trips.")["passed"]
 
 def test_right_page_passes():
-    pass
+    answer = make_answer("After 4 hours (BMO Ascend World Elite, page 36).", [36, 40])
+    assert check_citation(GOLDEN, answer)["passed"]
 
 def test_wrong_page_fails():
-    pass
+    answer = make_answer("After 4 hours (BMO Ascend World Elite, page 40).", [36, 40])
+    assert not check_citation(GOLDEN, answer)["passed"]
 
 def test_page_search_never_found_fails():
-    pass
+    answer = make_answer("After 4 hours (BMO Ascend World Elite, page 36).", [40])
+    assert not check_citation(GOLDEN, answer)["passed"]
 
 def test_no_citation_fails():
-    pass
+    answer = make_answer("After 4 hours", [36])
+    assert not check_citation(GOLDEN, answer)["passed"]
 
 def test_several_pages_must_cite_all():
-    pass    
+    GOLDEN["type"] = "several_pages"
+    GOLDEN["pages"] = [36, 37]
+
+    one = make_answer("After 4 hours (BMO Ascend World Elite, page 36).", [36, 37])
+    two = make_answer("After 4 hours (BMO Ascend World Elite, page 36) (BMO Ascend World Elite, page 37).", [36, 37])
+
+    assert not check_citation(GOLDEN, one)["passed"]
+    assert check_citation(GOLDEN, two)["passed"]
+
